@@ -2,6 +2,8 @@
 
 <img width="1902" height="866" alt="image" src="https://github.com/user-attachments/assets/38247d12-82ef-4caf-905b-97187d9f6110" />
 
+### **Live App** : https://45aa39a8.agenticdesk.pages.dev/
+
 
 I built MyGenius AI to move beyond separate AI demos and bring useful AI workflows into one workspace. The repository contains the original specialised-agent experiments as well as **AgenticDesk**, a self-hosted AI workspace, and **CareerPilot**, a LangGraph-based career workflow that runs inside AgenticDesk.
 
