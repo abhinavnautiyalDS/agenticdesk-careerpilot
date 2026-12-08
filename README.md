@@ -36,7 +36,7 @@ The main engineering goals were:
 | Cloudflare Worker | API gateway that validates browser origins and routes, injects the backend gateway token, and proxies requests to the private API. |
 | Deployment and docs | Local development notes, EC2 deployment templates, implementation notes, and architecture documentation. |
 
-The active workspace code is under [`agenticdesk/`](agenticdesk/). Its implementation-specific documentation is in [`agenticdesk/README.md`](agenticdesk/README.md).
+The active workspace code is under [`agenticdesk/`](agenticdesk/). Start with [`agenticdesk/README.md`](agenticdesk/README.md), then read the [complete technical deep dive](agenticdesk/docs/TECHNICAL_DEEP_DIVE.md) and [interview question bank](agenticdesk/docs/INTERVIEW_QUESTION_BANK.md) for source-level implementation details.
 
 ---
 
@@ -171,7 +171,7 @@ PDF / DOCX / TXT / Markdown
 
 The current AgenticDesk retrieval path is a lightweight SQLite-backed implementation with Python cosine scoring. It is **not FAISS**. The earlier MyGenius AI RAG module at the repository root is a separate implementation and uses LangChain with FAISS.
 
-Document uploads support PDF, DOCX, TXT, and Markdown. The configured default upload limit is 15 MB. In the current workspace implementation, uploaded knowledge documents are assigned a 24-hour expiry and are periodically purged.
+Document uploads support PDF, DOCX, TXT, and Markdown. The configured default upload limit is 15 MB. In the inspected source for this branch, document records do not have a 24-hour expiry scheduler.
 
 ### Chat response delivery
 
