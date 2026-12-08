@@ -1,5 +1,8 @@
 # MyGenius AI — AgenticDesk & CareerPilot
 
+<img width="1902" height="866" alt="image" src="https://github.com/user-attachments/assets/38247d12-82ef-4caf-905b-97187d9f6110" />
+
+
 I built MyGenius AI to move beyond separate AI demos and bring useful AI workflows into one workspace. The repository contains the original specialised-agent experiments as well as **AgenticDesk**, a self-hosted AI workspace, and **CareerPilot**, a LangGraph-based career workflow that runs inside AgenticDesk.
 
 The current focus of this branch is the AgenticDesk workspace and its CareerPilot workflow: a single interface for conversational assistance, document-grounded answers, web research, MCP tool integrations with human approval, and structured career assistance.
